@@ -1,0 +1,33 @@
+html,
+body,
+#root {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+html:has(body[data-app-view='bubble']),
+body[data-app-view='bubble'] {
+  min-width: 72px;
+  min-height: 72px;
+  width: 72px;
+  height: 72px;
+  background: transparent;
+  overflow: hidden;
+}
+
+body[data-app-view='bubble'] #root {
+  min-width: 72px;
+  min-height: 72px;
+  width: 72px;
+  height: 72px;
+  background: transparent;
+}
+
+a {
+  color: inherit;
+}
